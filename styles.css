@@ -93,6 +93,17 @@ a:hover {
   font-weight: 500;
 }
 
+@media (max-width: 520px) {
+  .nav {
+    flex-wrap: wrap;
+    row-gap: 12px;
+  }
+
+  .brand {
+    flex-basis: 100%;
+  }
+}
+
 /* Main */
 main.container {
   padding-top: 64px;
@@ -199,6 +210,41 @@ p {
   background: var(--text);
   color: var(--bg);
   text-decoration: none;
+}
+
+/* Legal documents */
+.doc {
+  font-size: 15px;
+}
+
+.doc h2 {
+  margin-top: 40px;
+}
+
+.doc ul {
+  margin: 0 0 16px;
+  padding-left: 20px;
+  color: var(--muted);
+}
+
+.doc li {
+  margin-bottom: 8px;
+}
+
+.doc strong {
+  color: var(--text);
+  font-weight: 550;
+}
+
+.doc-footer-links {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  font-size: 14px;
+  color: var(--muted);
 }
 
 /* Footer */
